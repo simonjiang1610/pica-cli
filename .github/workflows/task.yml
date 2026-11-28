@@ -31,11 +31,11 @@ on:
         description: '上传到 file.io'
         type: boolean
         default: false
-      # PICA_DL_CONCURRENCY:
-      #   description: '下载并发数'
-      #   required: true
-      #   type: number
-      #   default: 5
+      PICA_DL_CONCURRENCY:
+        description: '下载并发数'
+        required: true
+        type: number
+        default: 1024
       PICA_PRINT_FAVS:
         description: '打印收藏夹的全部内容'
         type: boolean
